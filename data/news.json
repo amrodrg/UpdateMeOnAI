@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-11-28T00:16:36.806Z",
+  "generatedAt": "2026-11-28T18:08:16.123Z",
   "items": [
+    {
+      "id": "e9d4642a1f7c3555",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "category": "Models",
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
     {
       "id": "a734da9d3a1d8760",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -1224,51 +1233,6 @@
       "category": "Models",
       "sourceName": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/transformers-mic"
-    },
-    {
-      "id": "e65fcafff408f808",
-      "title": "Building a multiplayer game world with autonomous Fable-class models",
-      "summary": "",
-      "publishedAt": "2026-10-29T17:00:26.000Z",
-      "category": "Models",
-      "sourceName": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/"
-    },
-    {
-      "id": "9349f418e7bc7ab4",
-      "title": "An updated Model Spec for more capable and beneficial AI",
-      "summary": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-      "publishedAt": "2026-10-29T17:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/updated-model-spec"
-    },
-    {
-      "id": "e508e29ae812fe58",
-      "title": "Granite Switch 4.1.1 — Update models like you update software",
-      "summary": "",
-      "publishedAt": "2026-10-29T13:37:07.000Z",
-      "category": "Models",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1"
-    },
-    {
-      "id": "5a25565ab71a8d06",
-      "title": "Le Chonk: Built for Coders, Trusted by Defenders.",
-      "summary": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe.",
-      "publishedAt": "2026-10-29T12:00:07.000Z",
-      "category": "Models",
-      "sourceName": "Mistral AI",
-      "sourceUrl": "https://mistral.ai/news/mistral-large-4-oss/"
-    },
-    {
-      "id": "0f01adb2acab0a67",
-      "title": "How we detect frontier model misalignment",
-      "summary": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
-      "publishedAt": "2026-10-29T09:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment"
     }
   ]
 }
