@@ -23,7 +23,10 @@ async function main() {
   const config = JSON.parse(
     await readFile(path.join(root, "sources.json"), "utf8"),
   ) as SourcesConfig;
-  const parser = new Parser({ timeout: 15000 });
+  const parser = new Parser({
+    timeout: 15000,
+    customFields: { item: ["media:content", "media:thumbnail"] },
+  });
   const items: NewsItem[] = [];
   let okSources = 0;
 

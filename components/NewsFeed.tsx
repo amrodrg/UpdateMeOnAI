@@ -131,6 +131,19 @@ export default function NewsFeed({ items, generatedAt }: { items: NewsItem[]; ge
                   isLead ? "sm:col-span-2 lg:col-span-3 sm:p-10" : ""
                 }`}
               >
+                {item.imageUrl && (
+                  <img
+                    src={item.imageUrl}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                    onError={(e) => e.currentTarget.remove()}
+                    className={`mb-4 w-full rounded-xl object-cover ring-1 ring-white/10 ${
+                      isLead ? "aspect-[21/9]" : "aspect-video"
+                    }`}
+                  />
+                )}
                 <div className="mb-4 flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
                     <span
