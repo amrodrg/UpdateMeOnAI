@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:09:11.740Z",
+  "generatedAt": "2026-11-29T18:08:13.811Z",
   "items": [
     {
       "id": "e9d4642a1f7c3555",
@@ -53,7 +53,8 @@
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "category": "Models",
       "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+      "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
     },
     {
       "id": "ac2f786b30f6d457",
@@ -98,7 +99,8 @@
       "publishedAt": "2026-11-23T17:00:00.000Z",
       "category": "Models",
       "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp"
     },
     {
       "id": "1259b534687dd8b3",
@@ -206,7 +208,8 @@
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "category": "Models",
       "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp"
     },
     {
       "id": "8c4432adfe17d06c",
@@ -260,7 +263,8 @@
       "publishedAt": "2026-11-18T17:00:00.000Z",
       "category": "Models",
       "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
     },
     {
       "id": "6e93a4cc09914f56",
@@ -440,7 +444,8 @@
       "publishedAt": "2026-11-17T17:00:00.000Z",
       "category": "Models",
       "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp"
     },
     {
       "id": "fd96ccdd509bd958",
@@ -674,7 +679,8 @@
       "publishedAt": "2026-11-12T18:00:00.000Z",
       "category": "Models",
       "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HydrogenUI_socialshare.max-600x600.format-webp.webp"
     },
     {
       "id": "64a6f20ebcc4dac1",
@@ -791,7 +797,8 @@
       "publishedAt": "2026-11-10T19:00:00.000Z",
       "category": "Models",
       "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/"
+      "sourceUrl": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Intelligence_Signature27.max-600x600.format-webp.webp"
     },
     {
       "id": "25de9b307d30f910",
@@ -854,7 +861,8 @@
       "publishedAt": "2026-11-10T14:00:00.000Z",
       "category": "Models",
       "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/"
+      "sourceUrl": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Adobe_snippet_hero.max-600x600.format-webp.webp"
     },
     {
       "id": "e086b6a569cdaf26",
@@ -872,7 +880,8 @@
       "publishedAt": "2026-11-10T13:00:00.000Z",
       "category": "Models",
       "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/"
+      "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp"
     },
     {
       "id": "1972a6107d7cc016",
@@ -1142,7 +1151,8 @@
       "publishedAt": "2026-11-05T17:00:00.000Z",
       "category": "Models",
       "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-omni-1.2_FZLql41.max-600x600.format-webp.webp"
     },
     {
       "id": "5bd02a39074589ea",
