@@ -43,3 +43,23 @@ test("home page links to the learn page", async ({ page }) => {
   await page.getByRole("link", { name: "Learn to build agents", exact: true }).click();
   await expect(page).toHaveURL(/\/learn\/?$/);
 });
+
+test("learner practices rewrite, spot-the-mistake, order, and scenario panels", async ({ page }) => {
+  await page.goto("/learn");
+
+  await page.locator("#learn-node-prompts").click();
+  await expect(page.getByRole("heading", { name: "Practice" })).toBeVisible();
+
+  await page.getByRole("button", { name: "Reveal example rewrite" }).click();
+  await expect(page.getByRole("button", { name: "Hide example rewrite" })).toBeVisible();
+
+  await page.getByRole("button", { name: /Check order/ }).first().click();
+  await expect(page.getByText(/Not the right order yet|Correct order/).first()).toBeVisible();
+
+  await page.getByRole("button", { name: /Move .* up/ }).nth(1).click();
+  await expect(page.getByText(/moved to position/).first()).toBeVisible();
+
+  await expect(page.getByRole("heading", { name: "Scenarios" })).toBeVisible();
+  await page.locator("fieldset").last().getByRole("radio").nth(0).check();
+  await expect(page.locator("section").filter({ hasText: "Source:" }).first()).toBeVisible();
+});

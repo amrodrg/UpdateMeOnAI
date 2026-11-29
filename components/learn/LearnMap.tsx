@@ -11,6 +11,7 @@ import {
 } from "@/lib/learn-map";
 import { activeStreak, bumpStreak, EMPTY_STREAK, localDay, parseStreak, quizScore, type StreakState } from "@/lib/learn-progress";
 import Confetti from "@/components/learn/Confetti";
+import { ExercisePanels, ScenarioPanel } from "@/components/learn/ExercisePanels";
 
 const STORAGE_KEY = "updatemeonai.learn.progress";
 const QUIZ_STORAGE_KEY = "updatemeonai.learn.quiz";
@@ -397,6 +398,17 @@ export default function LearnMap() {
                 })}
               </ol>
             </div>
+
+            {selected.exercises.length > 0 && <ExercisePanels exercises={selected.exercises} />}
+
+            {selected.scenarios.length > 0 && (
+              <div className="space-y-6">
+                <h3 className="text-sm font-semibold text-white">Scenarios</h3>
+                {selected.scenarios.map((scenario) => (
+                  <ScenarioPanel key={scenario.scenario} scenario={scenario} />
+                ))}
+              </div>
+            )}
 
             <button
               type="button"
