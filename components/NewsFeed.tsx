@@ -12,9 +12,9 @@ const BADGE_STYLES: Record<Category, string> = {
   Models: "bg-violet-400/15 text-violet-300 ring-violet-400/40",
 };
 
-const ACCENT_RULES: Record<Category, string> = {
-  Copilot: "border-t-cyan-400/70",
-  Models: "border-t-violet-400/70",
+const DOT_STYLES: Record<Category, string> = {
+  Copilot: "bg-cyan-400",
+  Models: "bg-violet-400",
 };
 
 const formatDate = (iso: string) =>
@@ -68,7 +68,7 @@ export default function NewsFeed({ items, generatedAt }: { items: NewsItem[]; ge
     <MotionConfig reducedMotion="user">
     <section aria-label="AI news">
       <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <div role="tablist" aria-label="Filter by category" className="flex flex-wrap gap-2">
+        <div role="tablist" aria-label="Filter by category" className="inline-flex flex-wrap gap-1 rounded-full bg-white/5 p-1 ring-1 ring-white/10">
           {CATEGORIES.map((c) => {
             const count = c === "All" ? items.length : counts[c];
             return (
@@ -79,16 +79,16 @@ export default function NewsFeed({ items, generatedAt }: { items: NewsItem[]; ge
                 onClick={() => setCategory(c)}
                 className={`rounded-full px-4 py-2 text-sm font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 ${
                   category === c
-                    ? "bg-stone-100 text-slate-950 shadow-lg shadow-black/30"
-                    : "bg-white/5 text-slate-300 ring-1 ring-white/10 hover:bg-white/10"
+                    ? "bg-stone-100 text-slate-950 shadow-md shadow-black/20"
+                    : "text-slate-300 hover:text-white"
                 }`}
               >
-                {c} <span className="ml-1 opacity-70">{count}</span>
+                {c} <span className="ml-1 tabular-nums opacity-70">{count}</span>
               </button>
             );
           })}
         </div>
-        <label className="relative sm:w-72">
+        <label className="relative sm:w-80">
           <span className="sr-only">Search news</span>
           <input
             ref={searchRef}
@@ -96,7 +96,7 @@ export default function NewsFeed({ items, generatedAt }: { items: NewsItem[]; ge
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search titles and summaries… (press /)"
-            className="w-full rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:border-violet-400 focus:outline-none focus:ring-2 focus:ring-violet-400/30"
+            className="w-full rounded-full border border-white/10 bg-white/5 px-5 py-2.5 text-sm text-slate-100 placeholder:text-slate-500 focus:border-cyan-300 focus:outline-none focus:ring-2 focus:ring-cyan-300/30"
           />
         </label>
       </div>
@@ -127,8 +127,8 @@ export default function NewsFeed({ items, generatedAt }: { items: NewsItem[]; ge
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.97 }}
                 transition={{ duration: 0.25 }}
-                className={`group flex flex-col rounded-2xl border border-white/10 border-t-2 ${ACCENT_RULES[item.category]} bg-white/[0.04] p-6 backdrop-blur transition hover:-translate-y-1 motion-reduce:transition-none motion-reduce:hover:translate-y-0 hover:border-violet-400/40 hover:bg-white/[0.07] hover:shadow-xl hover:shadow-violet-500/10 ${
-                  isLead ? "sm:col-span-2 lg:col-span-3 sm:p-10" : ""
+                className={`group flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] backdrop-blur transition hover:-translate-y-1 motion-reduce:transition-none motion-reduce:hover:translate-y-0 hover:border-cyan-300/30 hover:bg-white/[0.07] hover:shadow-2xl hover:shadow-black/20 ${
+                  isLead ? "sm:col-span-2 lg:col-span-3 sm:flex-row" : ""
                 }`}
               >
                 {item.imageUrl && (
@@ -139,16 +139,18 @@ export default function NewsFeed({ items, generatedAt }: { items: NewsItem[]; ge
                     decoding="async"
                     referrerPolicy="no-referrer"
                     onError={(e) => e.currentTarget.remove()}
-                    className={`mb-4 w-full rounded-xl object-cover ring-1 ring-white/10 ${
-                      isLead ? "aspect-[21/9]" : "aspect-video"
+                    className={`w-full object-cover ${
+                      isLead ? "aspect-[16/9] sm:aspect-auto sm:w-1/2 sm:min-h-72" : "aspect-video"
                     }`}
                   />
                 )}
+                <div className={`flex flex-1 flex-col p-6 ${isLead ? "sm:p-10" : ""}`}>
                 <div className="mb-4 flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
                     <span
-                      className={`rounded-full px-3 py-1 text-xs font-semibold ring-1 ${BADGE_STYLES[item.category]}`}
+                      className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold ring-1 ${BADGE_STYLES[item.category]}`}
                     >
+                      <span aria-hidden="true" className={`h-1.5 w-1.5 rounded-full ${DOT_STYLES[item.category]}`} />
                       {item.category}
                     </span>
                     {isRecent(item, generated) && (
@@ -177,17 +179,23 @@ export default function NewsFeed({ items, generatedAt }: { items: NewsItem[]; ge
                     {item.summary}
                   </p>
                 )}
-                <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-4 text-sm">
-                  <span className="text-slate-400">{item.sourceName}</span>
+                <div className="mt-auto flex items-center justify-between gap-3 border-t border-white/10 pt-4 text-sm">
+                  <span className="flex min-w-0 items-center gap-2 text-slate-400">
+                    <span aria-hidden="true" className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/10 text-[10px] font-semibold uppercase text-slate-200">
+                      {item.sourceName.slice(0, 2)}
+                    </span>
+                    <span className="truncate">{item.sourceName}</span>
+                  </span>
                   <a
                     href={item.sourceUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-semibold text-cyan-300 transition group-hover:text-violet-300"
+                    className="shrink-0 font-semibold text-cyan-300 transition group-hover:text-violet-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
                   >
-                    Read original
+                    Read original <span aria-hidden="true">→</span>
                     <span className="sr-only"> (opens {item.sourceName} in a new tab)</span>
                   </a>
+                </div>
                 </div>
               </motion.li>
               );
