@@ -12,7 +12,9 @@ test("copilot guide teaches the workflow and links back to learn", async ({ page
   await expect(page.getByRole("heading", { name: "Connect Higgsfield in four steps" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Recommended skills and agents" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Newest Copilot updates" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Learn to build agents" })).toHaveAttribute("href", "/learn");
+  await expect(
+    page.getByRole("navigation", { name: "Breadcrumb" }).getByRole("link", { name: "Learn to build agents" }),
+  ).toHaveAttribute("href", "/learn");
 });
 
 test("home page links to the copilot guide", async ({ page }) => {
