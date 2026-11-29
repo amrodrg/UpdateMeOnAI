@@ -3,6 +3,7 @@ import {
   applyTopicFilter,
   canonicalUrl,
   categorize,
+  extractImageUrl,
   extractiveSummary,
   finalizeItems,
   itemId,
@@ -209,5 +210,22 @@ describe("isRecent", () => {
 
   it("ignores items published in the future", () => {
     expect(isRecent(makeItem({ publishedAt: "2025-03-02T00:00:00.000Z" }), now, 48)).toBe(false);
+  });
+});
+
+describe("extractImageUrl", () => {
+  it("prefers an image enclosure and rejects non-https urls", () => {
+    expect(extractImageUrl({ enclosure: { url: "https://x.test/a.jpg", type: "image/jpeg" } })).toBe("https://x.test/a.jpg");
+    expect(extractImageUrl({ enclosure: { url: "http://x.test/a.jpg", type: "image/jpeg" } })).toBeUndefined();
+  });
+
+  it("reads media:content and media:thumbnail attributes", () => {
+    expect(extractImageUrl({ "media:content": { $: { url: "https://x.test/m.png", type: "image/png" } } })).toBe("https://x.test/m.png");
+    expect(extractImageUrl({ "media:thumbnail": [{ $: { url: "https://x.test/t.webp" } }] })).toBe("https://x.test/t.webp");
+  });
+
+  it("falls back to the first img in the feed HTML and ignores non-images", () => {
+    expect(extractImageUrl({ content: '<p>hi</p><img src="https://x.test/c.jpg">' })).toBe("https://x.test/c.jpg");
+    expect(extractImageUrl({ enclosure: { url: "https://x.test/audio.mp3", type: "audio/mpeg" } })).toBeUndefined();
   });
 });
