@@ -127,7 +127,7 @@ export default function NewsFeed({ items, generatedAt }: { items: NewsItem[]; ge
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.97 }}
                 transition={{ duration: 0.25 }}
-                className={`group flex flex-col rounded-2xl border border-white/10 border-t-2 ${ACCENT_RULES[item.category]} bg-white/[0.04] p-6 backdrop-blur transition hover:-translate-y-1 hover:border-violet-400/40 hover:bg-white/[0.07] hover:shadow-xl hover:shadow-violet-500/10 ${
+                className={`group flex flex-col rounded-2xl border border-white/10 border-t-2 ${ACCENT_RULES[item.category]} bg-white/[0.04] p-6 backdrop-blur transition hover:-translate-y-1 motion-reduce:transition-none motion-reduce:hover:translate-y-0 hover:border-violet-400/40 hover:bg-white/[0.07] hover:shadow-xl hover:shadow-violet-500/10 ${
                   isLead ? "sm:col-span-2 lg:col-span-3 sm:p-10" : ""
                 }`}
               >
