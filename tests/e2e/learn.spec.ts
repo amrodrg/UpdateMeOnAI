@@ -63,3 +63,15 @@ test("learner practices rewrite, spot-the-mistake, order, and scenario panels", 
   await page.locator("fieldset").last().getByRole("radio").nth(0).check();
   await expect(page.locator("section").filter({ hasText: "Source:" }).first()).toBeVisible();
 });
+
+test("keyboard focus stays on the order controls when an item reaches the end", async ({ page }) => {
+  await page.goto("/learn");
+  await page.locator("#learn-node-prompts").click();
+
+  const down = page.getByRole("button", { name: /Move .* down/ }).first();
+  await down.focus();
+  await page.keyboard.press("Enter");
+  await page.keyboard.press("Enter");
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("button", { name: "Move Attach the relevant file down" })).toBeFocused();
+});
