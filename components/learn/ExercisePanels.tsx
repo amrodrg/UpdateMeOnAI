@@ -4,7 +4,7 @@ import { useId, useState, type DragEvent } from "react";
 import type { Exercise, OrderExercise, RewriteExercise, ScenarioQuestion, SpotMistakeExercise } from "@/lib/learn-map";
 
 const BUTTON =
-  "rounded-full px-3 py-1.5 text-xs font-semibold ring-1 ring-white/15 transition hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 disabled:opacity-40";
+  "rounded-full px-3 py-1.5 text-xs font-semibold ring-1 ring-white/15 transition hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 aria-disabled:opacity-40";
 
 export function ExercisePanels({ exercises }: { exercises: Exercise[] }) {
   if (exercises.length === 0) return null;
@@ -136,8 +136,8 @@ function OrderPanel({ exercise }: { exercise: OrderExercise }) {
             className="flex items-center gap-2 rounded-xl bg-white/5 p-3 text-sm text-slate-200 ring-1 ring-white/10"
           >
             <span className="flex-1">{i + 1}. {item}</span>
-            <button type="button" onClick={() => move(i, i - 1)} disabled={i === 0} aria-label={`Move ${item} up`} className={BUTTON}>↑</button>
-            <button type="button" onClick={() => move(i, i + 1)} disabled={i === order.length - 1} aria-label={`Move ${item} down`} className={BUTTON}>↓</button>
+            <button type="button" onClick={() => move(i, i - 1)} aria-disabled={i === 0} aria-label={`Move ${item} up`} className={BUTTON}>↑</button>
+            <button type="button" onClick={() => move(i, i + 1)} aria-disabled={i === order.length - 1} aria-label={`Move ${item} down`} className={BUTTON}>↓</button>
           </li>
         ))}
       </ol>
