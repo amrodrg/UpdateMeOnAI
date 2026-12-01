@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-11-30T18:09:01.356Z",
+  "generatedAt": "2026-12-01T06:16:40.283Z",
   "items": [
+    {
+      "id": "ca05aa11881f9341",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "summary": "8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-30T21:12:27.000Z",
+      "category": "Models",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"
+    },
+    {
+      "id": "99f1203c621dbf07",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new… The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-30T19:59:59.000Z",
+      "category": "Models",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
+    },
     {
       "id": "d62724b66bea12e5",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
@@ -9,6 +27,16 @@
       "category": "Copilot",
       "sourceName": "GitHub Blog",
       "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "id": "af6f245f558be2b2",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "category": "Models",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
     },
     {
       "id": "b0781d4fb6cfd139",
