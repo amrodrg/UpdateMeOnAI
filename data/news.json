@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-02T12:13:22.675Z",
+  "generatedAt": "2026-12-02T18:10:48.380Z",
   "items": [
+    {
+      "id": "aebbfcc22f9e3942",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "summary": "4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "publishedAt": "2026-12-02T05:19:19.000Z",
+      "category": "Models",
+      "sourceName": "Mistral AI",
+      "sourceUrl": "https://mistral.ai/news/glm-5-4/"
+    },
     {
       "id": "168bf55a76147ee1",
       "title": "Google will allow you to opt out of AI training without losing your search history",
@@ -413,6 +422,15 @@
       "category": "Models",
       "sourceName": "Google DeepMind",
       "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+    },
+    {
+      "id": "a946de570e778246",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "summary": "",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "category": "Models",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
     },
     {
       "id": "0191a8cf5007a7e3",
