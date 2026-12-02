@@ -1,6 +1,35 @@
 {
-  "generatedAt": "2026-12-01T12:13:53.221Z",
+  "generatedAt": "2026-12-02T00:21:12.574Z",
   "items": [
+    {
+      "id": "168bf55a76147ee1",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\"…",
+      "publishedAt": "2026-12-01T22:15:33.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "03131219414bb036",
+      "title": "Targeted organization model rules are closing down",
+      "summary": "com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-01T22:10:45.000Z",
+      "category": "Models",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+    },
+    {
+      "id": "2611e724b328a815",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet…",
+      "publishedAt": "2026-12-01T21:07:43.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
     {
       "id": "ca05aa11881f9341",
       "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
@@ -9,6 +38,15 @@
       "category": "Models",
       "sourceName": "GitHub Changelog",
       "sourceUrl": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"
+    },
+    {
+      "id": "bf3a42422129d9e1",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "summary": "8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). 8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-30T21:12:27.000Z",
+      "category": "Models",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
     },
     {
       "id": "99f1203c621dbf07",
@@ -20,6 +58,15 @@
       "sourceUrl": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
     },
     {
+      "id": "8a901234fcd146b9",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-30T19:59:59.000Z",
+      "category": "Models",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+    },
+    {
       "id": "d62724b66bea12e5",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
@@ -27,6 +74,15 @@
       "category": "Copilot",
       "sourceName": "GitHub Blog",
       "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "id": "86e212725e614ccf",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Blog",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
     },
     {
       "id": "af6f245f558be2b2",
@@ -113,6 +169,15 @@
       "sourceUrl": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
     },
     {
+      "id": "3bbb672e7b646baf",
+      "title": "Copilot code review billing will default to the organization",
+      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele… The post Copilot code review billing will default to the organization appeared first on The…",
+      "publishedAt": "2026-11-25T22:18:03.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
+    },
+    {
       "id": "bbd93c6708a57349",
       "title": "How to choose the next safe step in application modernization",
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
@@ -120,6 +185,15 @@
       "category": "Copilot",
       "sourceName": "GitHub Blog",
       "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
+    },
+    {
+      "id": "aceccf6d26d1bb4a",
+      "title": "How to choose the next safe step in application modernization",
+      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-25T15:00:00.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Blog",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
     },
     {
       "id": "7eea171611f31c8f",
