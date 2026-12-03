@@ -1,6 +1,44 @@
 {
-  "generatedAt": "2026-12-03T06:16:58.230Z",
+  "generatedAt": "2026-12-03T18:11:00.163Z",
   "items": [
+    {
+      "id": "4423ff500a05e7a8",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "category": "Models",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "d44ee207c5415fbe",
+      "title": "LinkedIn still has a ton of AI posts",
+      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. \" If you're not sure whether that includes the latest career advice you've seen on…",
+      "publishedAt": "2026-12-03T17:30:05.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "c86dc9c84cf7f490",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "",
+      "publishedAt": "2026-12-03T15:55:32.000Z",
+      "category": "Models",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "id": "1ccb733e36ad74d3",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "publishedAt": "2026-12-03T12:00:09.000Z",
+      "category": "Models",
+      "sourceName": "Mistral AI",
+      "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics/"
+    },
     {
       "id": "b29cd02dde08de01",
       "title": "The demand for frontier intelligence",
@@ -1411,42 +1449,6 @@
       "category": "Models",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/index/devrev-enterprise-self-service"
-    },
-    {
-      "id": "4d3938441f216409",
-      "title": "Palette: teaching a small model to build decks in your design language",
-      "summary": "",
-      "publishedAt": "2026-11-03T16:35:36.000Z",
-      "category": "Models",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/ibm-research/palette-deck-building"
-    },
-    {
-      "id": "b5cba0d011349b3b",
-      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-      "summary": "",
-      "publishedAt": "2026-11-03T16:29:48.000Z",
-      "category": "Models",
-      "sourceName": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
-    },
-    {
-      "id": "20ff7d9385ef646d",
-      "title": "Arnis turns any place on Earth into a Minecraft world",
-      "summary": "Louis Erbkamm built the first prototype in his free time. Now GitHub Copilot helps him maintain it alone. The post Arnis turns any place on Earth into a Minecraft world appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-03T16:00:00.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Blog",
-      "sourceUrl": "https://github.blog/open-source/maintainers/arnis-turns-any-place-on-earth-into-a-minecraft-world/"
-    },
-    {
-      "id": "34e7d62615202d0d",
-      "title": "How Cisco defends at machine speed with OpenAI",
-      "summary": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
-      "publishedAt": "2026-11-03T08:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/cisco-cyber"
     }
   ]
 }
