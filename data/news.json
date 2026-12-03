@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-02T18:10:48.380Z",
+  "generatedAt": "2026-12-03T00:23:39.816Z",
   "items": [
+    {
+      "id": "b29cd02dde08de01",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "category": "Models",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "id": "d7a4a1e1febff055",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live…",
+      "publishedAt": "2026-12-02T19:01:43.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "49abbdc1c6e300e0",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-02T18:22:05.000Z",
+      "category": "Models",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
+    },
     {
       "id": "aebbfcc22f9e3942",
       "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
@@ -1410,15 +1438,6 @@
       "category": "Models",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/index/cisco-cyber"
-    },
-    {
-      "id": "a6f54d325d31634f",
-      "title": "Transformers Model Integration Contracts",
-      "summary": "",
-      "publishedAt": "2026-11-03T00:00:00.000Z",
-      "category": "Models",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/transformers-mic"
     }
   ]
 }
