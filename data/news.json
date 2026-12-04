@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-04T00:23:12.773Z",
+  "generatedAt": "2026-12-04T06:11:48.529Z",
   "items": [
+    {
+      "id": "e3cd574894733487",
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first…",
+      "publishedAt": "2026-12-04T01:29:34.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+    },
+    {
+      "id": "5eca8860eaebf67e",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "category": "Models",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/qwen4"
+    },
     {
       "id": "7e809406becf35b2",
       "title": "Copilot code review: Dependency vulnerability and license compliance scans",
