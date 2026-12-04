@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-04T12:10:04.837Z",
+  "generatedAt": "2026-12-04T18:08:19.111Z",
   "items": [
+    {
+      "id": "4d233fcb8e8623e4",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
+      "category": "Models",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
     {
       "id": "e3cd574894733487",
       "title": "GitHub Copilot server-to-server authentication is now generally available",
