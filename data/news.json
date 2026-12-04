@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-03T18:11:00.163Z",
+  "generatedAt": "2026-12-04T00:23:12.773Z",
   "items": [
+    {
+      "id": "7e809406becf35b2",
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-03T23:47:58.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+    },
+    {
+      "id": "b3750d9742861c19",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub…",
+      "publishedAt": "2026-12-03T20:05:47.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+    },
     {
       "id": "4423ff500a05e7a8",
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -10,6 +28,26 @@
       "sourceName": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "4346a676d698d15a",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "category": "Models",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "e80007847ac4e2bd",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including…",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "id": "d44ee207c5415fbe",
@@ -29,6 +67,16 @@
       "category": "Models",
       "sourceName": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "id": "f72d1d4093660015",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "category": "Models",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
     },
     {
       "id": "1ccb733e36ad74d3",
@@ -1440,15 +1488,6 @@
       "category": "Copilot",
       "sourceName": "GitHub Changelog",
       "sourceUrl": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant"
-    },
-    {
-      "id": "981785a01550309d",
-      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-      "summary": "1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/devrev-enterprise-self-service"
     }
   ]
 }
