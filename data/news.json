@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-04T18:08:19.111Z",
+  "generatedAt": "2026-12-05T00:17:10.944Z",
   "items": [
+    {
+      "id": "ed8721f5db57f7eb",
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub…",
+      "publishedAt": "2026-12-04T22:38:42.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/"
+    },
+    {
+      "id": "176cbcb97efa2ed5",
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "summary": "148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-04T20:53:47.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+    },
     {
       "id": "4d233fcb8e8623e4",
       "title": "Ash: a leading Physical AI model built for the edge",
@@ -1506,15 +1524,6 @@
       "category": "Models",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/index/merge-builds-with-openai"
-    },
-    {
-      "id": "d53634b505a78ccb",
-      "title": "GitHub Copilot is now available in Xcode’s coding assistant",
-      "summary": "You can now work with GitHub Copilot directly in Xcode’s built-in coding assistant, bringing Copilot into your native Xcode workflow. The integration is now in public preview, available starting with… The post GitHub Copilot is now available in Xcode’s coding assistant appeared first on The GitHub…",
-      "publishedAt": "2026-11-04T19:10:40.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant"
     }
   ]
 }
