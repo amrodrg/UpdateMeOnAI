@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:18:28.661Z",
+  "generatedAt": "2026-12-06T12:09:06.150Z",
   "items": [
     {
       "id": "9f4c5b3a363371b3",
@@ -1443,15 +1443,6 @@
       "category": "Models",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/11/06/underdog-shows-off-a-32mb-speech-model-in-new-demo/"
-    },
-    {
-      "id": "525555dfe497cbaa",
-      "title": "Usage metrics API adds code review details and addressed rate",
-      "summary": "The enterprise and organization repository-level Copilot usage metrics reports now show what happens to Copilot code review feedback. A new copilot_code_review object on each repos-1-day row reports how many Copilot-reviewed… The post Usage metrics API adds code review details and addressed rate…",
-      "publishedAt": "2026-11-06T00:19:07.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-05-usage-metrics-api-adds-code-review-details-and-addressed-rate"
     }
   ]
 }
