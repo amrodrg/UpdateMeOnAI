@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:09:06.150Z",
+  "generatedAt": "2026-12-06T18:07:30.010Z",
   "items": [
     {
       "id": "9f4c5b3a363371b3",
@@ -1434,15 +1434,6 @@
       "category": "Copilot",
       "sourceName": "GitHub Changelog",
       "sourceUrl": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2"
-    },
-    {
-      "id": "a128386b25427955",
-      "title": "Underdog shows off a 32MB speech model in new demo",
-      "summary": "Despite its small size, Underdog's new model can generate both speech and music.",
-      "publishedAt": "2026-11-06T13:02:16.000Z",
-      "category": "Models",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/06/underdog-shows-off-a-32mb-speech-model-in-new-demo/"
     }
   ]
 }
