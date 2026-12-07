@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:18:08.781Z",
+  "generatedAt": "2026-12-07T06:16:34.622Z",
   "items": [
     {
       "id": "9f4c5b3a363371b3",
@@ -1398,15 +1398,6 @@
       "category": "Models",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development"
-    },
-    {
-      "id": "cc9249299f5d778e",
-      "title": "Copilot code review: API management and review overview updates",
-      "summary": "You can now manage GitHub Copilot code review settings through the REST and GraphQL APIs, from enterprise policy down to individual repositories. Copilot’s review overview comment is now more compact,… The post Copilot code review: API management and review overview updates appeared first on The…",
-      "publishedAt": "2026-11-07T00:27:19.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates"
     }
   ]
 }
