@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-07T12:09:57.144Z",
+  "generatedAt": "2026-12-07T18:08:14.909Z",
   "items": [
+    {
+      "id": "f58d010746dbdb64",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The…",
+      "publishedAt": "2026-12-07T16:54:29.000Z",
+      "category": "Models",
+      "sourceName": "GitHub Blog",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    },
     {
       "id": "9f4c5b3a363371b3",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -1389,15 +1398,6 @@
       "category": "Models",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia"
-    },
-    {
-      "id": "eecad6fef1daea32",
-      "title": "Why a new report on Anthropic automating AI development is alarming researchers",
-      "summary": "Anthropic CEO Dario Amodei. | Photo: Jason Henry/Bloomberg via Getty Images Anthropic is using AI to build more powerful AI. And it appears to be working remarkably well, with the company's models improving roughly twice as quickly as a year ago, with little indication of slowing down.",
-      "publishedAt": "2026-11-07T12:30:00.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development"
     }
   ]
 }
