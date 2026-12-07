@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:07:30.010Z",
+  "generatedAt": "2026-12-07T00:18:08.781Z",
   "items": [
     {
       "id": "9f4c5b3a363371b3",
@@ -1407,33 +1407,6 @@
       "category": "Copilot",
       "sourceName": "GitHub Changelog",
       "sourceUrl": "https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates"
-    },
-    {
-      "id": "a5fcc1255202f357",
-      "title": "Copilot impact dashboard adds chat and VS Code agent usage",
-      "summary": "The Agent adoption chart in the Copilot impact dashboard now includes Copilot Chat and the VS Code Agents window, so you can see engagement across nine Copilot experiences. The adoption… The post Copilot impact dashboard adds chat and VS Code agent usage appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-06T22:17:28.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage"
-    },
-    {
-      "id": "92b8001eea640de4",
-      "title": "Beyond code generation: A developer’s guide to agentic engineering",
-      "summary": "Writing code got faster. The work around it didn't. See how you can plan, write code, review changes, and investigate production issues with GitHub Copilot, and what work still needs your judgment.",
-      "publishedAt": "2026-11-06T22:15:59.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Blog",
-      "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/"
-    },
-    {
-      "id": "353c4d26111c8c91",
-      "title": "GitHub Copilot weekly releases — November 2",
-      "summary": "This week, Copilot comes to JetBrains Air and Xcode’s coding assistant, with updates to help you manage pull requests, settings, and agent sessions. GitHub Copilot app Set up Agent Merge… The post GitHub Copilot weekly releases — November 2 appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-06T21:00:26.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2"
     }
   ]
 }
