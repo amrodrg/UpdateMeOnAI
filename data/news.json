@@ -1,15 +1,54 @@
 {
-  "generatedAt": "2026-12-08T12:09:56.364Z",
+  "generatedAt": "2026-12-08T18:08:35.676Z",
   "items": [
     {
+      "id": "dd8cfd0a4d0efedb",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "category": "Models",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "65949432abcb606c",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "category": "Models",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "2d309876da951494",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with…",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
       "id": "e84d7ab23838314e",
-      "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
       "summary": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal…",
       "publishedAt": "2026-12-08T11:35:34.000Z",
       "category": "Models",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "9d9823e93f22dcd6",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "category": "Models",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/millennium-expands-openai-access"
     },
     {
       "id": "f58d010746dbdb64",
