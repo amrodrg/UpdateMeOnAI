@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-08T18:08:35.676Z",
+  "generatedAt": "2026-12-09T00:16:34.918Z",
   "items": [
+    {
+      "id": "d52ecee2b6c8055a",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The…",
+      "publishedAt": "2026-12-08T21:31:00.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
     {
       "id": "dd8cfd0a4d0efedb",
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -40,6 +50,15 @@
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "6e720a665ec56d08",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "category": "Models",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
     },
     {
       "id": "9d9823e93f22dcd6",
@@ -1438,15 +1457,6 @@
       "category": "Models",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/index/coderabbit-codex-daybreak"
-    },
-    {
-      "id": "f0be6325bfc4dec9",
-      "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
-      "summary": ", attends a media briefing following the company's \"Japan AI Ecosystem\" reception in Tokyo, Japan, on Thursday, July 16, 2026. Japan is planning to buy 27,500 next-generation Rubin chips from Nvidia Corp. to build a homegrown foundational AI model for robots.",
-      "publishedAt": "2026-11-08T22:54:50.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia"
     }
   ]
 }
