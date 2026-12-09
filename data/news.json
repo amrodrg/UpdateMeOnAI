@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-09T12:11:53.696Z",
+  "generatedAt": "2026-12-09T18:09:00.077Z",
   "items": [
+    {
+      "id": "4016d3819469a581",
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The…",
+      "publishedAt": "2026-12-09T14:30:00.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
     {
       "id": "d52ecee2b6c8055a",
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
@@ -68,6 +78,15 @@
       "category": "Models",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "id": "2973301badf44309",
+      "title": "GitHub Copilot in Visual Studio — November update",
+      "summary": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. The post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-07T23:47:58.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/"
     },
     {
       "id": "f58d010746dbdb64",
@@ -1412,42 +1431,6 @@
       "category": "Models",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2"
-    },
-    {
-      "id": "e8884a0ba45abd76",
-      "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
-      "summary": "At 10 cents per million input tokens, Ember is significantly cheaper than frontier competitors like Haiku and Luna.",
-      "publishedAt": "2026-11-09T18:00:00.000Z",
-      "category": "Models",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/"
-    },
-    {
-      "id": "a3eb4dc7ae89c15a",
-      "title": "Claude Fable 5.2 in GitHub Copilot",
-      "summary": "2, Anthropic’s newest Fable model, is now generally available in GitHub Copilot. You can use it for complex, multistep coding tasks across large codebases. 2 in GitHub Copilot appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-09T16:46:43.000Z",
-      "category": "Models",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot"
-    },
-    {
-      "id": "a1d6a1e656f4ce84",
-      "title": "Disney and Adobe are building generative AI tools together",
-      "summary": "Who wants a hand-designed and creatively curated monorail anyway. | Image: Disney / Adobe The Walt Disney Company has teamed up with Adobe to develop proprietary \"artist-led\" generative AI models to support Disney's production pipeline. The multiyear partnership was announced today at Adobe's MAX…",
-      "publishedAt": "2026-11-09T15:38:56.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1029773/disney-adobe-generative-ai-partnership"
-    },
-    {
-      "id": "952d2516af2e9054",
-      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-      "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-      "publishedAt": "2026-11-09T13:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/control-room"
     }
   ]
 }
