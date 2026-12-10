@@ -1,6 +1,61 @@
 {
-  "generatedAt": "2026-12-09T18:09:00.077Z",
+  "generatedAt": "2026-12-10T06:14:43.182Z",
   "items": [
+    {
+      "id": "f85627619834ce68",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "summary": "",
+      "publishedAt": "2026-12-09T23:56:27.000Z",
+      "category": "Models",
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+    },
+    {
+      "id": "05efa4d4d0c6aa96",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "summary": "",
+      "publishedAt": "2026-12-09T22:58:54.000Z",
+      "category": "Models",
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
+    },
+    {
+      "id": "630bf434011006cc",
+      "title": "datasette-llama-server 0.1a0",
+      "summary": "",
+      "publishedAt": "2026-12-09T22:49:53.000Z",
+      "category": "Models",
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+    },
+    {
+      "id": "ba565683dff6a505",
+      "title": "Severity filters for GitHub Copilot code review",
+      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-09T22:36:10.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+    },
+    {
+      "id": "e472e806ce2378d4",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "category": "Models",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
+    },
+    {
+      "id": "28093f77227eb7cb",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "summary": "",
+      "publishedAt": "2026-12-09T19:14:53.000Z",
+      "category": "Models",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    },
     {
       "id": "4016d3819469a581",
       "title": "Google is rolling out its Gemini AI agent for work",
@@ -1359,78 +1414,6 @@
       "category": "Models",
       "sourceName": "Simon Willison",
       "sourceUrl": "https://simonwillison.net/2026/Nov/10/muse-ember/"
-    },
-    {
-      "id": "19c160f4485a55c0",
-      "title": "Quoting Prompting Claude Fable 5.2",
-      "summary": "",
-      "publishedAt": "2026-11-10T05:34:14.000Z",
-      "category": "Models",
-      "sourceName": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/"
-    },
-    {
-      "id": "5f3963726dbe36e6",
-      "title": "Decision Models in Hugging Face",
-      "summary": "",
-      "publishedAt": "2026-11-10T00:00:00.000Z",
-      "category": "Models",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/decision"
-    },
-    {
-      "id": "37e4452e64c861cf",
-      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-      "publishedAt": "2026-11-10T00:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/cogent-security"
-    },
-    {
-      "id": "1cd01b15863e291a",
-      "title": "Locating the source of a mysterious beep with Claude",
-      "summary": "",
-      "publishedAt": "2026-11-09T23:57:21.000Z",
-      "category": "Models",
-      "sourceName": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/"
-    },
-    {
-      "id": "6b6709b612e5913e",
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "publishedAt": "2026-11-09T19:51:47.000Z",
-      "category": "Models",
-      "sourceName": "Google DeepMind",
-      "sourceUrl": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
-    },
-    {
-      "id": "a3bc8ca770f44f2d",
-      "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-      "summary": "Anthropic says the new models \"show improvements in areas like coding, reasoning, and vision,\" as well as in communicating more clearly with users.",
-      "publishedAt": "2026-11-09T19:24:51.000Z",
-      "category": "Models",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/"
-    },
-    {
-      "id": "5ef93d9981a0db1c",
-      "title": "Apple’s $50 Intelligence Usage Packs extend access to some AI features",
-      "summary": "99, as spotted by 9to5Mac. \" These Intelligence Usage Packs, as Apple calls them, will allow users to continue accessing certain Apple Intelligence features that have usage limits because they rely on cloud-based AI models from OpenAI or Google Gemini. The Usage Packs can only be used … Read the…",
-      "publishedAt": "2026-11-09T19:09:58.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro"
-    },
-    {
-      "id": "ea9e227012293141",
-      "title": "Anthropic launches new Claude Fable and Mythos 5.2 models",
-      "summary": "2, which it says are designed to take on \"daunting\" technical challenges. 1 versions of the Fable and Mythos models. 2 is good at challenging software engineering problems, Anthropic says, and can orchestrate agent teams and tackle long-running projects.",
-      "publishedAt": "2026-11-09T19:00:00.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2"
     }
   ]
 }
