@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-10T06:14:43.182Z",
+  "generatedAt": "2026-12-10T12:12:13.037Z",
   "items": [
+    {
+      "id": "34fee8e29b83bd3d",
+      "title": "Quoting Claude Model 4",
+      "summary": "",
+      "publishedAt": "2026-12-10T07:35:15.000Z",
+      "category": "Models",
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
+    },
+    {
+      "id": "3c88d05b000115f8",
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in the GitHub Copilot app appeared first on…",
+      "publishedAt": "2026-12-10T06:51:01.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+    },
     {
       "id": "f85627619834ce68",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
@@ -1387,33 +1405,6 @@
       "sourceName": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "1972a6107d7cc016",
-      "title": "Opening the datasets behind our AI weather models",
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "publishedAt": "2026-11-10T11:13:04.000Z",
-      "category": "Models",
-      "sourceName": "Google DeepMind",
-      "sourceUrl": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/"
-    },
-    {
-      "id": "9092d5eb66f29547",
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/singapore-airlines-travel-work"
-    },
-    {
-      "id": "cba41f0395d50b9e",
-      "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
-      "summary": "",
-      "publishedAt": "2026-11-10T07:28:21.000Z",
-      "category": "Models",
-      "sourceName": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/10/muse-ember/"
     }
   ]
 }
