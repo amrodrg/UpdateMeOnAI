@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-11T12:11:27.472Z",
+  "generatedAt": "2026-12-11T18:09:38.988Z",
   "items": [
+    {
+      "id": "afe76e65272a854f",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\"…",
+      "publishedAt": "2026-12-11T13:00:00.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "e81222d1930030d5",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "category": "Models",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
     {
       "id": "9d5126d864ba81b8",
       "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -1306,33 +1325,6 @@
       "category": "Models",
       "sourceName": "Simon Willison",
       "sourceUrl": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/"
-    },
-    {
-      "id": "02bfed5e7aa817ea",
-      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-      "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-      "publishedAt": "2026-11-11T18:00:00.000Z",
-      "category": "Models",
-      "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
-    },
-    {
-      "id": "943bd9ebdd36c562",
-      "title": "Google’s AlphaGenome 2 zooms in on the cellular roots of disease",
-      "summary": "A graphic representing Google’s AlphaGenome Atlas. | Image: Google Researchers at Google DeepMind have unveiled a new AI model designed to unravel how changes in our DNA affect different cells, giving scientists a more detailed view of a notoriously difficult problem that could hold important…",
-      "publishedAt": "2026-11-11T15:00:00.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1031524/google-deepmind-alphagenome-2-genetic-ai-model"
-    },
-    {
-      "id": "87209848417b63cf",
-      "title": "Plurai wants to help AI agents work better using the same approach that helped get self-driving cars to roads",
-      "summary": "Like the end-to-end models trained to drive cars, AI agents are probabilistic systems operating in unpredictable environments.",
-      "publishedAt": "2026-11-11T14:00:00.000Z",
-      "category": "Models",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/11/plurai-wants-to-help-ai-agents-work-better-using-the-same-approach-that-helped-get-self-driving-cars-to-roads/"
     }
   ]
 }
