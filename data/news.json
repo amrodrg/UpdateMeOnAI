@@ -1,6 +1,53 @@
 {
-  "generatedAt": "2026-12-10T18:09:28.358Z",
+  "generatedAt": "2026-12-11T00:20:30.288Z",
   "items": [
+    {
+      "id": "9d5126d864ba81b8",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. 3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView.",
+      "publishedAt": "2026-12-10T21:59:56.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "4a4294b9a23a4dee",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-10T19:34:24.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+    },
+    {
+      "id": "a894a8967ae81768",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.…",
+      "publishedAt": "2026-12-10T19:29:32.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "413991a54afca56a",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "",
+      "publishedAt": "2026-12-10T19:15:09.000Z",
+      "category": "Models",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    },
+    {
+      "id": "c25240e046ea63b1",
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "summary": "0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. 0: Copilot-assisted and per-account commits appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-10T17:56:49.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+    },
     {
       "id": "6d73916f7b91eafc",
       "title": "Image generation in GitHub Copilot is generally available",
@@ -1295,61 +1342,6 @@
       "category": "Models",
       "sourceName": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/qvac/botpsy"
-    },
-    {
-      "id": "b5d37a4739ec4800",
-      "title": "GitHub App support for Enterprise Copilot seat management",
-      "summary": "Enterprise GitHub Apps can now call the enterprise-level Copilot seat management APIs to control which users and enterprise teams are assigned Copilot seats. The Copilot seat management APIs are accessible… The post GitHub App support for Enterprise Copilot seat management appeared first on The…",
-      "publishedAt": "2026-11-11T00:10:31.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-10-github-app-support-for-enterprise-copilot-seat-management"
-    },
-    {
-      "id": "11568aa8dfcf9a3c",
-      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-      "summary": "",
-      "publishedAt": "2026-11-11T00:00:00.000Z",
-      "category": "Models",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/token-pooling"
-    },
-    {
-      "id": "5bf610d1dd7d8e14",
-      "title": "llm-gemini 0.36",
-      "summary": "",
-      "publishedAt": "2026-11-10T20:09:44.000Z",
-      "category": "Models",
-      "sourceName": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/10/llm-gemini/"
-    },
-    {
-      "id": "78c954e9f04a3e5c",
-      "title": "Gemini 4 Carbon in GitHub Copilot",
-      "summary": "Gemini 4 Carbon, Google’s latest model, is now generally available in GitHub Copilot. It is designed for complex coding, agentic, and reasoning tasks, with a focus on secure code generation… The post Gemini 4 Carbon in GitHub Copilot appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-10T19:26:51.000Z",
-      "category": "Models",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-10-gemini-4-carbon-in-github-copilot"
-    },
-    {
-      "id": "68219fdebd4ad78c",
-      "title": "PSI is trying to make a business out of AI-driven scientific discovery",
-      "summary": "PSI used an unreleased Anthropic model to answer a fundamental question about quantum computing that scientists have pursued for nearly two decades.",
-      "publishedAt": "2026-11-10T19:03:52.000Z",
-      "category": "Models",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/"
-    },
-    {
-      "id": "fafff4292c09fd93",
-      "title": "Gemini Intelligence: New features, on more devices",
-      "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
-      "publishedAt": "2026-11-10T19:00:00.000Z",
-      "category": "Models",
-      "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Intelligence_Signature27.max-600x600.format-webp.webp"
     }
   ]
 }
