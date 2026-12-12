@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:11:09.758Z",
+  "generatedAt": "2026-12-12T18:08:52.339Z",
   "items": [
     {
       "id": "8c2f4a08cdb33959",
@@ -1325,34 +1325,6 @@
       "category": "Models",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/"
-    },
-    {
-      "id": "5b69826eead48a96",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "summary": "",
-      "publishedAt": "2026-11-12T18:00:50.000Z",
-      "category": "Models",
-      "sourceName": "Google DeepMind",
-      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-    },
-    {
-      "id": "d6d23163b98ddfa1",
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
-      "publishedAt": "2026-11-12T18:00:00.000Z",
-      "category": "Models",
-      "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HydrogenUI_socialshare.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "64a6f20ebcc4dac1",
-      "title": "AI chatbots are recommending fake retail websites, study finds",
-      "summary": "Shoppers using AI chatbots to research products or find places to buy items could be directed to imposters and other risky websites, a new study found. The study conducted by IP protection firm Podqi and shared exclusively with The Verge prompted ChatGPT, Gemini, and Perplexity with a handful of…",
-      "publishedAt": "2026-11-12T17:00:00.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations"
     }
   ]
 }
