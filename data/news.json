@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-11T18:09:38.988Z",
+  "generatedAt": "2026-12-12T00:19:49.027Z",
   "items": [
+    {
+      "id": "0904755cc16586f4",
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-12T00:11:13.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+    },
+    {
+      "id": "c530ccf1893932c2",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "3 Astra, our new flagship model for your hardest work.",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "category": "Models",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "id": "0377ef84a0e9eaf7",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. 3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone…",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
     {
       "id": "afe76e65272a854f",
       "title": "Elizabeth Warren is sharpening her knives for the AI industry",
@@ -1307,24 +1335,6 @@
       "category": "Models",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations"
-    },
-    {
-      "id": "cbda9238a3684b28",
-      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "summary": "",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "category": "Models",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/3d-lora-finetuning"
-    },
-    {
-      "id": "8cfe95d5a7efcad0",
-      "title": "Gemini Decisions API",
-      "summary": "",
-      "publishedAt": "2026-11-11T22:03:25.000Z",
-      "category": "Models",
-      "sourceName": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/"
     }
   ]
 }
