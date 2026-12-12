@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-12T00:19:49.027Z",
+  "generatedAt": "2026-12-12T12:11:09.758Z",
   "items": [
+    {
+      "id": "8c2f4a08cdb33959",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "summary": "3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. 3 Astra in GitHub Copilot appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-12T00:36:06.000Z",
+      "category": "Models",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+    },
     {
       "id": "0904755cc16586f4",
       "title": "Improvements to GitHub Copilot usage reporting",
@@ -9,6 +18,15 @@
       "category": "Copilot",
       "sourceName": "GitHub Changelog",
       "sourceUrl": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+    },
+    {
+      "id": "7ffe01c610ece69a",
+      "title": "GPT-6.3 Astra",
+      "summary": "",
+      "publishedAt": "2026-12-11T22:30:41.000Z",
+      "category": "Models",
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
     },
     {
       "id": "c530ccf1893932c2",
