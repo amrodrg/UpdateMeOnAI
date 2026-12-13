@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-12T18:08:52.339Z",
+  "generatedAt": "2026-12-13T06:13:09.682Z",
   "items": [
+    {
+      "id": "f599b547901cf637",
+      "title": "Decision models in GitHub Copilot",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-12T20:14:56.000Z",
+      "category": "Models",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+    },
     {
       "id": "8c2f4a08cdb33959",
       "title": "GPT-6.3 Astra in GitHub Copilot",
@@ -1271,60 +1280,6 @@
       "category": "Models",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on"
-    },
-    {
-      "id": "aeee01f562824dca",
-      "title": "llm-gemini 0.37",
-      "summary": "",
-      "publishedAt": "2026-11-12T22:55:19.000Z",
-      "category": "Models",
-      "sourceName": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/12/llm-gemini/"
-    },
-    {
-      "id": "a3e1afb4a33deb1b",
-      "title": "Google’s new Gemini model is better at understanding complicated questions",
-      "summary": "\" The new model can break down your questions and address each part in its responses. It's available starting today in search, the Gemini app, all tiers of Google AI Studio, the Gemini API, Gemini for business, and in Google Antigravity for Google AI Pro and Ultra subscribers. \" Google says Gemini…",
-      "publishedAt": "2026-11-12T21:55:32.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen"
-    },
-    {
-      "id": "fb1ddd2a5ff741f6",
-      "title": "Nebius tests the neocloud playbook with $40 billion in planned spending",
-      "summary": "Nebius plans to fund its $40 billion AI infrastructure expansion through customer prepayments and loans, even as delays at a Microsoft data center raise questions about its financing model.",
-      "publishedAt": "2026-11-12T21:27:10.000Z",
-      "category": "Models",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/"
-    },
-    {
-      "id": "67672a694e389b29",
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-      "publishedAt": "2026-11-12T20:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/business/customer-stories/amplitude"
-    },
-    {
-      "id": "341363dd4020e2e5",
-      "title": "Google’s latest Search upgrade promises better answers to your most complicated questions",
-      "summary": "Powered by Gemini 4 Hydrogen, Google's AI Mode is getting better at understanding complex queries, surfacing relevant links, and delivering richer visual responses.",
-      "publishedAt": "2026-11-12T19:27:45.000Z",
-      "category": "Models",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/"
-    },
-    {
-      "id": "4a496b32dce8dcb7",
-      "title": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
-      "summary": "Jensen Huang’s resignation raises questions about Nvidia’s commitment to open source AI, including its Hugging Face acquisition, open-weight models, and advocacy against restrictions, as the company navigates a leadership transition.",
-      "publishedAt": "2026-11-12T18:39:23.000Z",
-      "category": "Models",
-      "sourceName": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/"
     }
   ]
 }
