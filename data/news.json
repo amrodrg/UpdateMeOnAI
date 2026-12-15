@@ -1,6 +1,116 @@
 {
-  "generatedAt": "2026-12-15T12:11:16.195Z",
+  "generatedAt": "2026-12-15T18:09:50.924Z",
   "items": [
+    {
+      "id": "470c3da240f30e89",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "category": "Models",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    },
+    {
+      "id": "c6f69cb6981c8bfd",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "category": "Models",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    },
+    {
+      "id": "a97f5886210b8742",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "category": "Models",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "22162d103fd5b520",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database…",
+      "publishedAt": "2026-12-15T16:30:00.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "e77b64fd43265927",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "summary": "1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Blog",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+    },
+    {
+      "id": "09c845ef38de5e08",
+      "title": "GitHub Copilot now supports computer use in cloud sessions",
+      "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+    },
+    {
+      "id": "2aa1022d397e81ce",
+      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+      "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The…",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+    },
+    {
+      "id": "df552e76c2416a2a",
+      "title": "Copilot Automations: easier sharing and new tools",
+      "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/"
+    },
+    {
+      "id": "be96de548a080ba9",
+      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+      "summary": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut… The post Copilot code review: Max, Adaptive, security scans generally available, new 30% off…",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    },
+    {
+      "id": "b58448829951b8f2",
+      "title": "New ways to build and test with Copilot in the cloud",
+      "summary": "You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'… The post New ways to build and test with Copilot in the cloud appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
+    },
+    {
+      "id": "a83e276b86e03943",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "category": "Models",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/rad-tfm"
+    },
+    {
+      "id": "b8d15c129b8995d5",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "category": "Models",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/phonon-small"
+    },
     {
       "id": "29af788cd2ea3f59",
       "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
