@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-16T18:07:06.167Z",
+  "generatedAt": "2026-12-17T00:15:02.597Z",
   "items": [
+    {
+      "id": "bdff5338abe91ecf",
+      "title": "Enterprise teams now support up to 15,000 members",
+      "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00… The post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-16T21:24:56.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/"
+    },
+    {
+      "id": "426d0015ac991523",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "category": "Models",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
     {
       "id": "59bc889e8b953000",
       "title": "How to use evals to make GitHub Copilot more effective",
@@ -18,6 +36,15 @@
       "category": "Models",
       "sourceName": "GitHub Changelog",
       "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
+    },
+    {
+      "id": "4cebee8e00bfdb0d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "category": "Models",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
     },
     {
       "id": "624afa75f327c5f9",
@@ -1379,42 +1406,6 @@
       "sourceName": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "fd96ccdd509bd958",
-      "title": "GitHub Copilot weekly releases — November 9",
-      "summary": "This week, bring GitHub Enterprise Server repositories into the Copilot app and see which agent sessions need you first in VS Code. You can also try two new models, Claude… The post GitHub Copilot weekly releases — November 9 appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-16T21:34:53.000Z",
-      "category": "Models",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9"
-    },
-    {
-      "id": "ff1caf51baeac277",
-      "title": "GitHub Copilot models deprecated on November 16, 2026",
-      "summary": "As of today, November 16, 2026, we have deprecated the following models across most GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). Note… The post GitHub Copilot models deprecated on November 16, 2026 appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-16T20:25:20.000Z",
-      "category": "Models",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026"
-    },
-    {
-      "id": "a06076806a0e698d",
-      "title": "Control where GitHub Copilot customizations come from",
-      "summary": "As an enterprise administrator, you can now require selected GitHub Copilot customizations to come from plugins or managed settings, rather than standalone user or project configuration. Combined with marketplace restrictions,… The post Control where GitHub Copilot customizations come from…",
-      "publishedAt": "2026-11-16T19:48:33.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from"
-    },
-    {
-      "id": "c04e20070f0fc9a3",
-      "title": "VS Code retires the Local harness in February 2027",
-      "summary": "146 deprecates the Local harness, the older software that coordinates the model, context, and tools for GitHub Copilot agent sessions in the editor. The Local harness will… The post VS Code retires the Local harness in February 2027 appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-16T19:22:56.000Z",
-      "category": "Models",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027"
     }
   ]
 }
