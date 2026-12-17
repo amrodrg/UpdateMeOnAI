@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-17T00:15:02.597Z",
+  "generatedAt": "2026-12-17T06:10:29.206Z",
   "items": [
+    {
+      "id": "ff101eacf26ce329",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "summary": "3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-17T01:09:56.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    },
     {
       "id": "bdff5338abe91ecf",
       "title": "Enterprise teams now support up to 15,000 members",
