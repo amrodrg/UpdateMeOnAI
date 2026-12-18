@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-18T00:15:45.303Z",
+  "generatedAt": "2026-12-18T06:09:45.141Z",
   "items": [
+    {
+      "id": "71b662a530543c98",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.",
+      "publishedAt": "2026-12-18T00:58:37.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/"
+    },
+    {
+      "id": "c95c04a9321362be",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-18T00:46:43.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"
+    },
     {
       "id": "9cbec51ba202a55e",
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -1326,15 +1344,6 @@
       "category": "Models",
       "sourceName": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse"
-    },
-    {
-      "id": "99be0c0a7e074380",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "publishedAt": "2026-11-18T06:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/managing-frontier-ai-risk"
     }
   ]
 }
