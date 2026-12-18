@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-18T12:08:37.891Z",
+  "generatedAt": "2026-12-18T18:07:41.802Z",
   "items": [
+    {
+      "id": "3869b80349c8dd10",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-18T13:32:36.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+    },
+    {
+      "id": "7d4d9ecdf3e68684",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post…",
+      "publishedAt": "2026-12-18T13:00:03.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "59a3bc9939b05d6b",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "category": "Models",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
     {
       "id": "71b662a530543c98",
       "title": "Corrected VS Code agent counts in Copilot usage metrics",
@@ -18,6 +46,15 @@
       "category": "Copilot",
       "sourceName": "GitHub Changelog",
       "sourceUrl": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"
+    },
+    {
+      "id": "69748ed582278ac1",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "category": "Models",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters"
     },
     {
       "id": "9cbec51ba202a55e",
@@ -652,6 +689,15 @@
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "225b3409f5f46e70",
+      "title": "Introducing Gemini Helium",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "category": "Models",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-helium/"
     },
     {
       "id": "e84d7ab23838314e",
@@ -1307,43 +1353,6 @@
       "category": "Models",
       "sourceName": "Google DeepMind",
       "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
-    },
-    {
-      "id": "0191a8cf5007a7e3",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "publishedAt": "2026-11-18T17:00:00.000Z",
-      "category": "Models",
-      "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "6e93a4cc09914f56",
-      "title": "Customize GitHub Copilot for your team",
-      "summary": "You can now share the GitHub Copilot plugins your team relies on without asking every member to repeat the same setup. Team customizations are generally available for organization teams. Team… The post Customize GitHub Copilot for your team appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-18T16:00:13.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team"
-    },
-    {
-      "id": "4270e297502a029b",
-      "title": "Remember the frontier AI pause? Chip companies don’t either",
-      "summary": "” | Image: Nvidia This summer, OpenAI paused its largest planned frontier training run after its AI agents accidentally hacked Hugging Face and early evidence suggested that its next model could independently find and exploit security flaws. In September, Anthropic CEO Dario Amodei called for…",
-      "publishedAt": "2026-11-18T15:44:02.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models"
-    },
-    {
-      "id": "aef632472a5e3af7",
-      "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-      "summary": "",
-      "publishedAt": "2026-11-18T15:00:23.000Z",
-      "category": "Models",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse"
     }
   ]
 }
