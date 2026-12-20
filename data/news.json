@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:09:23.334Z",
+  "generatedAt": "2026-12-20T12:07:58.623Z",
   "items": [
     {
       "id": "a077186f78fc98de",
@@ -1281,15 +1281,6 @@
       "category": "Models",
       "sourceName": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app"
-    },
-    {
-      "id": "7ad44f990f0c53ef",
-      "title": "Combatting adversarial distillation",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "publishedAt": "2026-11-20T10:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/combatting-adversarial-distillation"
     }
   ]
 }
