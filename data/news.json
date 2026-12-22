@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:15:37.167Z",
+  "generatedAt": "2026-12-22T06:10:40.852Z",
   "items": [
     {
       "id": "96f349ad0804e67b",
@@ -93,6 +93,15 @@
       "category": "Models",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "id": "8d12fe1fc95325c9",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "category": "Models",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     },
     {
       "id": "a077186f78fc98de",
