@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-24T06:10:36.938Z",
+  "generatedAt": "2026-12-24T12:08:31.855Z",
   "items": [
+    {
+      "id": "70b6a6367853d148",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. \"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report, \"they deliberately modified the software used to…",
+      "publishedAt": "2026-12-24T10:50:37.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
     {
       "id": "80a48f888933360d",
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
