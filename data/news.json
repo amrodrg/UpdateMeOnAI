@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-24T12:08:31.855Z",
+  "generatedAt": "2026-12-24T18:07:21.474Z",
   "items": [
+    {
+      "id": "82d3a79dd2bc06d7",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. \" A variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. \"…",
+      "publishedAt": "2026-12-24T13:08:03.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
     {
       "id": "70b6a6367853d148",
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -1331,34 +1341,6 @@
       "category": "Copilot",
       "sourceName": "GitHub Blog",
       "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
-    },
-    {
-      "id": "7eea171611f31c8f",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "",
-      "publishedAt": "2026-11-24T16:53:59.000Z",
-      "category": "Models",
-      "sourceName": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"
-    },
-    {
-      "id": "a7a0adf7d6c734e3",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "category": "Models",
-      "sourceName": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "ac2f786b30f6d457",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "publishedAt": "2026-11-24T13:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
     }
   ]
 }
