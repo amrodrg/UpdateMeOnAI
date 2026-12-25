@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-24T18:07:21.474Z",
+  "generatedAt": "2026-12-25T00:15:03.690Z",
   "items": [
+    {
+      "id": "dd9edaaf9449f4f9",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub…",
+      "publishedAt": "2026-12-24T19:35:18.000Z",
+      "category": "Copilot",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+    },
     {
       "id": "82d3a79dd2bc06d7",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
