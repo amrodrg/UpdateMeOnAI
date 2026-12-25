@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:08:22.557Z",
+  "generatedAt": "2026-12-25T18:07:10.231Z",
   "items": [
     {
       "id": "dd9edaaf9449f4f9",
@@ -1332,24 +1332,6 @@
       "category": "Copilot",
       "sourceName": "GitHub Changelog",
       "sourceUrl": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
-    },
-    {
-      "id": "bbd93c6708a57349",
-      "title": "How to choose the next safe step in application modernization",
-      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Blog",
-      "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
-    },
-    {
-      "id": "aceccf6d26d1bb4a",
-      "title": "How to choose the next safe step in application modernization",
-      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Blog",
-      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
     }
   ]
 }
