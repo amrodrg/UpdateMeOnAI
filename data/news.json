@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:09:36.206Z",
+  "generatedAt": "2026-12-26T12:08:14.156Z",
   "items": [
     {
       "id": "dd9edaaf9449f4f9",
@@ -1305,15 +1305,6 @@
       "category": "Models",
       "sourceName": "Simon Willison",
       "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-    },
-    {
-      "id": "a734da9d3a1d8760",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "",
-      "publishedAt": "2026-11-26T11:37:17.000Z",
-      "category": "Models",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
     }
   ]
 }
