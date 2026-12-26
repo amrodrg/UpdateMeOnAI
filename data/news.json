@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:07:10.231Z",
+  "generatedAt": "2026-12-26T00:14:44.757Z",
   "items": [
     {
       "id": "dd9edaaf9449f4f9",
@@ -1314,24 +1314,6 @@
       "category": "Models",
       "sourceName": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-    },
-    {
-      "id": "69c0601d70f93f1e",
-      "title": "Copilot code review billing will default to the organization",
-      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep… The post Copilot code review billing will default to the organization appeared first on The GitHub Blog.",
-      "publishedAt": "2026-11-25T22:18:03.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
-    },
-    {
-      "id": "3bbb672e7b646baf",
-      "title": "Copilot code review billing will default to the organization",
-      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele… The post Copilot code review billing will default to the organization appeared first on The…",
-      "publishedAt": "2026-11-25T22:18:03.000Z",
-      "category": "Copilot",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
     }
   ]
 }
