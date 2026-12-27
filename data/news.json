@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-27T12:08:17.297Z",
+  "generatedAt": "2026-12-27T18:06:44.843Z",
   "items": [
+    {
+      "id": "626a9cf1fa76876d",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "category": "Models",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
     {
       "id": "dd9edaaf9449f4f9",
       "title": "Automations cron trigger and more in Copilot for JetBrains",
