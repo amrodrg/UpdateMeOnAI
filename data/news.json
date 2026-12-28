@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:09:29.596Z",
+  "generatedAt": "2026-12-28T18:07:48.163Z",
   "items": [
     {
       "id": "626a9cf1fa76876d",
@@ -1305,15 +1305,6 @@
       "category": "Models",
       "sourceName": "Mistral AI",
       "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed/"
-    },
-    {
-      "id": "e9d4642a1f7c3555",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "summary": "",
-      "publishedAt": "2026-11-28T17:45:40.000Z",
-      "category": "Models",
-      "sourceName": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     }
   ]
 }
