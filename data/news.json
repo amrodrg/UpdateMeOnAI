@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-29T06:10:25.238Z",
+  "generatedAt": "2026-12-29T12:08:57.235Z",
   "items": [
+    {
+      "id": "5f7be6b405c87c77",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security…",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "category": "Models",
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
     {
       "id": "626a9cf1fa76876d",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
