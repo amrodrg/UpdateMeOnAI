@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:17:13.497Z",
+  "generatedAt": "2027-01-01T06:11:02.372Z",
   "items": [
     {
       "id": "1ccd002b76f4572a",
@@ -1206,15 +1206,6 @@
       "category": "Models",
       "sourceName": "GitHub Changelog",
       "sourceUrl": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
-    },
-    {
-      "id": "aebbfcc22f9e3942",
-      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-      "summary": "4 featuring advanced reasoning, image input support, and a 1M-token context window.",
-      "publishedAt": "2026-12-02T05:19:19.000Z",
-      "category": "Models",
-      "sourceName": "Mistral AI",
-      "sourceUrl": "https://mistral.ai/news/glm-5-4/"
     }
   ]
 }
