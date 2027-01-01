@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-31T12:08:46.560Z",
+  "generatedAt": "2027-01-01T00:17:13.497Z",
   "items": [
+    {
+      "id": "1ccd002b76f4572a",
+      "title": "Grok 5 and River-1-Base",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:33:36.000Z",
+      "category": "Models",
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    },
     {
       "id": "8fc32d8966601f43",
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -1206,44 +1215,6 @@
       "category": "Models",
       "sourceName": "Mistral AI",
       "sourceUrl": "https://mistral.ai/news/glm-5-4/"
-    },
-    {
-      "id": "b0b0d8a03e09294c",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "category": "Models",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/business/customer-stories/momentic"
-    },
-    {
-      "id": "168bf55a76147ee1",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\"…",
-      "publishedAt": "2026-12-01T22:15:33.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "03131219414bb036",
-      "title": "Targeted organization model rules are closing down",
-      "summary": "com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog.",
-      "publishedAt": "2026-12-01T22:10:45.000Z",
-      "category": "Models",
-      "sourceName": "GitHub Changelog",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
-    },
-    {
-      "id": "2611e724b328a815",
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet…",
-      "publishedAt": "2026-12-01T21:07:43.000Z",
-      "category": "Models",
-      "sourceName": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     }
   ]
 }
