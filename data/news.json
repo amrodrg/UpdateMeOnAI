@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:09:13.542Z",
+  "generatedAt": "2027-01-02T12:07:42.750Z",
   "items": [
     {
       "id": "84992e71ae9fb144",
@@ -1189,15 +1189,6 @@
       "sourceName": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "1ccb733e36ad74d3",
-      "title": "Introducing Mistral Crash Dynamics.",
-      "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
-      "publishedAt": "2026-12-03T12:00:09.000Z",
-      "category": "Models",
-      "sourceName": "Mistral AI",
-      "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics/"
     }
   ]
 }
